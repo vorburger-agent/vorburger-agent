@@ -1,0 +1,25 @@
+# Upstream AI/automation contribution policies respected by @vorburger-agent.
+# Maintainers: Feel free to open an issue or PR here to add/update your repo's policy or opt out;
+# alternatively just let vorburger@ know, and he'll be happy to do so.
+
+defaults:
+  post_as_agent: ask_human # Always require explicit @vorburger confirmation
+  check_contributing_md: true
+
+repositories:
+  NixOS/nixpkgs:
+    policy_url: https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#automationai-policy
+    checked: 2026-12-19
+    post_as_agent: false # @vorburger must post issues, comments, and PRs personally
+    llm_prose: false # No LLM prose in issues, PRs, comments, reviews, or commit bodies
+    llm_code: human_reviewed # Permitted with human review and understanding
+    commit_trailer: "Assisted-by: <tool> (<model>)" # Co-authored-by does NOT satisfy policy
+    notes: >
+      Provide bullet points only so @vorburger can write prose in their own words.
+      Also covers related NixOS/nixpkgs-core repositories.
+
+  vorburger/*:
+    post_as_agent: true
+    llm_prose: true
+    llm_code: human_reviewed
+    notes: Personal repositories; fork-and-PR / external-contributor workflow.

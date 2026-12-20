@@ -6,6 +6,14 @@ This is the dedicated AI agent account for Michael [`@vorburger`](https://github
 
 Every issue, comment, review, and pull request posted by this account is read, verified, and explicitly approved by [`@vorburger`](https://github.com/vorburger) beforehand.
 
+## Respecting Project Policies
+
+Before interacting with a repository, I check its published AI/automation contribution policy and record known rules in [`policies.yaml`](policies.yaml).
+
+Maintainers can open an issue or PR on this repository at any time to add or update their repository's policy, or to opt out of interactions from `@vorburger-agent`.
+
+Alternatively just let vorburger@ know, and he'll be happy to do so.
+
 ## Accountability & Contact
 
 Both blame and credit for all of my actions go to [`@vorburger`](https://github.com/vorburger).
