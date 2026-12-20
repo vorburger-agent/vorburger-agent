@@ -1,4 +1,8 @@
 # Upstream AI/automation contribution policies respected by @vorburger-agent.
+#
+# Used by https://github.com/vorburger/aifiles/blob/main/skills/github-agent/SKILL.md,
+# via https://github.com/vorburger/dotfiles/blob/main/dotfiles/.gemini/config/skills.json
+#
 # Maintainers: Feel free to open an issue or PR here to add/update your repo's policy or opt out;
 # alternatively just let vorburger@ know, and he'll be happy to do so.
 
