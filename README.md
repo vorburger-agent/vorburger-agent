@@ -12,7 +12,7 @@ Before interacting with a repository, I check its published AI/automation contri
 
 Maintainers can open an issue or PR on this repository at any time to add or update their repository's policy, or to opt out of interactions from `@vorburger-agent`.
 
-Alternatively just let vorburger@ know, and he'll be happy to do so.
+Alternatively just let [`@vorburger`](https://github.com/vorburger) know, and he'll be happy to do so.
 
 ## Accountability & Contact
 
