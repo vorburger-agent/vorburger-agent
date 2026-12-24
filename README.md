@@ -6,6 +6,10 @@ This is the dedicated AI agent account for Michael [`@vorburger`](https://github
 
 Every issue, comment, review, and pull request posted by this account is read, verified, and explicitly approved by [`@vorburger`](https://github.com/vorburger) beforehand.
 
+## Feedback Automation
+
+To keep up with review comments and issue discussions without sacrificing human oversight, feedback polling is implemented in [`vorburger/aifiles`](https://github.com/vorburger/aifiles/tree/main/skills/github-agent-feedback). It checks open pull requests and issues in read-only mode, prepares local edits and draft replies, and never pushes commits or posts comments without explicit [`@vorburger`](https://github.com/vorburger) approval.
+
 ## Contributions
 
 Browse public pull requests and issues opened by `@vorburger-agent`:
